@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
+  "name": "autonomousai-company",
+  "compatibility_date": "2026-12-14",
+  "workers_dev": false,
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "autonomousai.company", "custom_domain": true },
+    { "pattern": "www.autonomousai.company", "custom_domain": true }
+  ]
+}
