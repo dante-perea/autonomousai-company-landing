@@ -1,18 +1,12 @@
 <!doctype html>
-<html
-  lang="en"
-  data-foundry-ready="false"
-  data-active-beat="intention"
-  data-motion="full"
->
+<html lang="en" class="no-js" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ebe8e0">
-  <meta
-    name="description"
-    content="The Autonomous AI Company explores how valuable execution-validation loops move from AI-assisted, to automated, to autonomous."
-  >
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="The Autonomous AI Company explores how valuable execution-validation loops move from AI-assisted, to automated, to autonomous.">
+  <link rel="canonical" href="https://autonomousai.company/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://autonomousai.company/">
   <meta property="og:title" content="The Autonomous AI Company">
@@ -28,328 +22,204 @@
   <meta name="twitter:description" content="Which valuable loops can we close first?">
   <meta name="twitter:image" content="https://autonomousai.company/og-card.png">
   <title>The Autonomous AI Company</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    data-taic-font-resource
-    rel="preload"
-    href="https://fonts.gstatic.com/s/monasans/v4/o-0IIpQmx24alC5A4PNr5TRASf6M7Q.woff2"
-    as="font"
-    type="font/woff2"
-    crossorigin
-  >
-  <link
-    data-taic-font-resource
-    rel="preload"
-    href="https://fonts.gstatic.com/s/martianmono/v6/2V0PKIcADoYhV6w87xrTKjs4CYElh_VS9YA4TlTnaTq9wXulPFk.woff2"
-    as="font"
-    type="font/woff2"
-    crossorigin
-  >
-  <link
-    id="cinematic-fonts"
-    data-taic-font-resource
-    href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,300..800&family=Martian+Mono:wght@400;500&display=swap"
-    rel="stylesheet"
-  >
-  <link rel="stylesheet" href="./styles.css">
-  <link rel="stylesheet" href="./foundry.css">
-  <script src="./site.js" type="module"></script>
+  <link rel="icon" href="/logo-mark.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/GeistVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/GeistMonoVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try{if(localStorage.getItem('taic-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+  <link rel="stylesheet" href="/taic.css">
+  <script src="/site.js" type="module"></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Organization",
       "name": "The Autonomous AI Company",
       "url": "https://autonomousai.company",
-      "founder": {
-        "@type": "Person",
-        "name": "Dante Perea",
-        "url": "https://github.com/dante-perea"
-      },
+      "founder": { "@type": "Person", "name": "Dante Perea", "url": "https://github.com/dante-perea" },
       "sameAs": ["https://github.com/dante-perea"]
     }
   </script>
 </head>
-<body class="foundry-page">
-  <a class="foundry-skip-link" href="#main-content">Skip to the thesis</a>
-
-  <header class="foundry-header">
-    <a class="foundry-lockup" href="#intention" aria-label="The Autonomous AI Company, home">
-      <img src="./logo-mark.svg" alt="">
-      <span>The Autonomous AI Company</span>
-    </a>
-
-    <a class="foundry-thesis-link foundry-thesis-link--header" href="./thesis/">
-      <span class="foundry-thesis-link__long">Founding whitepaper</span>
-      <span class="foundry-thesis-link__short">Whitepaper</span>
-      <span aria-hidden="true">↗</span>
-    </a>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="nav-cap nav-logo" href="#top" aria-label="The Autonomous AI Company, home"><i class="sq" aria-hidden="true"></i><span><span class="long">The </span>Autonomous AI<span class="long"> Company</span></span></a>
+    <nav class="nav-cap nav-links" aria-label="Main">
+      <a class="nav-anchor" href="#verification">The loop</a>
+      <a class="nav-anchor" href="#frontiers">Frontiers</a>
+      <a class="nav-anchor" href="#scale">Company · CRO · Lab</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm magnetic" href="/thesis/"><span><span class="nav-cta-long">Founding </span>whitepaper</span> <span aria-hidden="true">↗</span></a>
+    </nav>
   </header>
 
   <main id="main-content">
-    <div class="foundry-track" data-foundry-track>
-      <div class="foundry-stage" data-foundry-stage>
-        <canvas id="foundry-canvas" aria-hidden="true"></canvas>
+    <span id="top"></span>
 
-        <div class="foundry-atmosphere" aria-hidden="true">
-          <div class="foundry-atmosphere__titanium"></div>
-          <div class="foundry-atmosphere__heat"></div>
-          <div class="foundry-atmosphere__grain"></div>
-          <div class="foundry-atmosphere__vignette"></div>
-        </div>
-
-        <div class="foundry-proof-line" data-proof-line aria-hidden="true">
-          <span class="foundry-proof-line__edge"></span>
-          <span class="foundry-proof-line__flare"></span>
-        </div>
-
-        <p class="foundry-progress-readout" data-progress-readout aria-hidden="true">
-          <span data-progress-current>01</span>
-          <span class="foundry-progress-readout__rule"></span>
-          <span>06</span>
-        </p>
-
-        <div class="foundry-beats">
-          <section
-            class="foundry-beat foundry-beat--intention"
-            id="intention"
-            data-beat
-            data-beat-index="0"
-            data-beat-name="intention"
-            data-story-stage="entropy"
-            data-active="true"
-            aria-labelledby="intention-title"
-          >
-            <div class="foundry-beat__copy">
-              <p class="foundry-beat__index">
-                <span>01</span>
-                <span>Entropy</span>
+    <!-- 01 · Intention -->
+    <section class="hero grid-bg" id="intention" aria-labelledby="intention-title">
+      <div class="container">
+        <div class="meta mono"><span>01 · Intention — The Autonomous AI Company</span><span class="meta-right">Founder-led · Agent-operated</span></div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div>
+              <p class="progression mono reveal" aria-label="Fewer people, then one person, then zero standing employees.">
+                <span>Fewer people</span><span class="arrow" aria-hidden="true">→</span><span>one person</span><span class="arrow" aria-hidden="true">→</span>
               </p>
-
-              <p class="foundry-progression" aria-label="Fewer people, then one person, then zero standing employees.">
-                <span data-kinetic-word>Fewer people</span>
-                <span aria-hidden="true">→</span>
-                <span data-kinetic-word>one person</span>
-                <span aria-hidden="true">→</span>
-              </p>
-
-              <h1 id="intention-title">
-                <span class="foundry-mask"><span data-mask-line>Zero standing</span></span>
-                <span class="foundry-mask foundry-mask--amber"><span data-mask-line>employees.</span></span>
-              </h1>
-
-              <p class="foundry-beat__lede">
-                Not because people lack value. Work has always been a proxy for value creation.
-                AI changes that mechanism.
-              </p>
-
-              <p class="foundry-beat__note">
-                Zero people is the direction. Value creation is the objective.
-              </p>
+              <h1 id="intention-title" class="h-hero split">Zero standing <em>employees.</em></h1>
             </div>
-          </section>
-
-          <section
-            class="foundry-beat foundry-beat--execution"
-            id="execution"
-            data-beat
-            data-beat-index="1"
-            data-beat-name="execution"
-            data-story-stage="atoms"
-            aria-labelledby="execution-title"
-          >
-            <div class="foundry-beat__copy">
-              <p class="foundry-beat__index">
-                <span>02</span>
-                <span>Atoms</span>
-              </p>
-
-              <h2 id="execution-title">
-                <span class="foundry-mask"><span data-mask-line>The cost of turning</span></span>
-                <span class="foundry-mask"><span data-mask-line>intention into output</span></span>
-                <span class="foundry-mask foundry-mask--amber"><span data-mask-line>is collapsing.</span></span>
-              </h2>
-
-              <p class="foundry-beat__lede">
-                AI already performs a meaningful share of work once supplied by people.
-                Execution moves from assisted, to automated, to autonomous.
-              </p>
-
-              <p class="foundry-beat__note">
-                As software becomes abundant, scarcity moves to attention, trust,
-                distribution and ownership of feedback loops.
-              </p>
-            </div>
-          </section>
-
-          <section
-            class="foundry-beat foundry-beat--verification"
-            id="verification"
-            data-beat
-            data-beat-index="2"
-            data-beat-name="verification"
-            data-story-stage="dna"
-            aria-labelledby="verification-title"
-          >
-            <div class="foundry-beat__copy">
-              <p class="foundry-beat__index">
-                <span>03</span>
-                <span>DNA</span>
-              </p>
-
-              <h2 id="verification-title">
-                <span class="foundry-mask"><span data-mask-line>Execution creates output.</span></span>
-                <span class="foundry-mask foundry-mask--amber"><span data-mask-line>Verification turns</span></span>
-                <span class="foundry-mask foundry-mask--amber"><span data-mask-line>it into value.</span></span>
-              </h2>
-
-              <ol class="foundry-loop" aria-label="The value creation loop">
-                <li><span>01</span><strong>Intention</strong></li>
-                <li><span>02</span><strong>Execution</strong></li>
-                <li><span>03</span><strong>Validation</strong></li>
-                <li><span>04</span><strong>Value</strong></li>
-              </ol>
-
-              <p class="foundry-beat__note">
-                Identify a valuable outcome. Close its execution-validation loop.
-                Make verification cheap. Build distribution and feedback around it.
-              </p>
-            </div>
-          </section>
-
-          <section
-            class="foundry-beat foundry-beat--frontiers"
-            id="frontiers"
-            data-beat
-            data-beat-index="3"
-            data-beat-name="frontiers"
-            data-story-stage="intelligence"
-            aria-labelledby="frontiers-title"
-          >
-            <div class="foundry-beat__copy">
-              <p class="foundry-beat__index">
-                <span>04</span>
-                <span>Intelligence</span>
-              </p>
-
-              <h2 id="frontiers-title">
-                <span class="foundry-mask"><span data-mask-line>Same loop.</span></span>
-                <span class="foundry-mask foundry-mask--amber"><span data-mask-line>Different cost of proof.</span></span>
-              </h2>
-
-              <div class="foundry-frontiers" aria-label="Applications and research">
-                <article>
-                  <p>Applications</p>
-                  <h3>Software has been solved.</h3>
-                  <p>
-                    Generate. Run. Test. Revise. Cheap verification makes specialized software
-                    viable for smaller niches.
-                  </p>
-                </article>
-
-                <article>
-                  <p>Research</p>
-                  <h3>Verification is next.</h3>
-                  <p>
-                    Physical verification is slower and expensive. Make it cheaper, faster
-                    and increasingly autonomous.
-                  </p>
-                </article>
+            <div class="plate">
+              <p class="lead reveal" style="--d:200">Not because people lack value. Work has always been a proxy for value creation. AI changes that mechanism.</p>
+              <p class="mono note reveal" style="--d:300">Zero people is the direction. Value creation is the objective.</p>
+              <div class="cta-row reveal" style="--d:400">
+                <a class="btn btn-primary btn-lg magnetic glow" href="/thesis/">Read the founding whitepaper <span class="arr" aria-hidden="true">→</span></a>
+                <a class="btn btn-outline btn-lg magnetic" href="#execution">Enter the continuum <span class="arr" aria-hidden="true">↓</span></a>
               </div>
             </div>
-          </section>
+          </div>
 
-          <section
-            class="foundry-beat foundry-beat--scale"
-            id="scale"
-            data-beat
-            data-beat-index="4"
-            data-beat-name="scale"
-            data-story-stage="autonomous-company"
-            aria-labelledby="scale-title"
-          >
-            <div class="foundry-beat__copy">
-              <p class="foundry-beat__index">
-                <span>05</span>
-                <span>AI</span>
-              </p>
-
-              <h2 id="scale-title">
-                <span class="foundry-mask"><span data-mask-line>Company.</span></span>
-                <span class="foundry-mask"><span data-mask-line>CRO.</span></span>
-                <span class="foundry-mask foundry-mask--amber"><span data-mask-line>Lab.</span></span>
-              </h2>
-
-              <ol class="foundry-scale" aria-label="The company, contract research organization and lab progression">
-                <li>
-                  <span>Now</span>
-                  <strong>Zero-people company</strong>
-                </li>
-                <li>
-                  <span>Next</span>
-                  <strong>Zero-people CRO</strong>
-                </li>
-                <li>
-                  <span>Frontier</span>
-                  <strong>Zero-people lab</strong>
-                </li>
-              </ol>
-
-              <p class="foundry-beat__note">
-                The Autonomous AI Company is my exploration function: company,
-                contract research organization, then lab.
-              </p>
+          <figure class="loopfig reveal" style="--d:250" data-loopfig aria-label="The value creation loop: intention, execution, validation, value.">
+            <div class="loopfig-bar mono"><span>Fig.01 — Value creation loop</span><span class="live"><i class="sq" aria-hidden="true"></i><span data-loop-label>Intention</span></span></div>
+            <div class="loopfig-body">
+              <svg viewBox="0 0 520 420" role="presentation" aria-hidden="true">
+                <path class="track" d="M100 70 H420 Q460 70 460 110 V310 Q460 350 420 350 H100 Q60 350 60 310 V110 Q60 70 100 70 Z" pathLength="1040"/>
+                <path class="runner" d="M100 70 H420 Q460 70 460 110 V310 Q460 350 420 350 H100 Q60 350 60 310 V110 Q60 70 100 70 Z" pathLength="1040"/>
+                <g class="node" data-name="Intention" transform="translate(195 48)"><rect width="130" height="44"/><text class="idx" x="12" y="27">01</text><text x="40" y="27">Intention</text></g>
+                <g class="node" data-name="Execution" transform="translate(395 188)"><rect width="130" height="44"/><text class="idx" x="12" y="27">02</text><text x="40" y="27">Execution</text></g>
+                <g class="node" data-name="Validation" transform="translate(195 328)"><rect width="130" height="44"/><text class="idx" x="12" y="27">03</text><text x="40" y="27">Validation</text></g>
+                <g class="node" data-name="Value" transform="translate(-5 188)"><rect width="130" height="44"/><text class="idx" x="12" y="27">04</text><text x="40" y="27">Value</text></g>
+                <text class="core" x="260" y="196" text-anchor="middle">Execution creates</text>
+                <text class="core" x="260" y="222" text-anchor="middle">output.</text>
+                <text class="core-sub" x="260" y="252" text-anchor="middle">VERIFICATION → VALUE</text>
+              </svg>
             </div>
-          </section>
-
-          <section
-            class="foundry-beat foundry-beat--judgement"
-            id="judgement"
-            data-beat
-            data-beat-index="5"
-            data-beat-name="judgement"
-            data-story-stage="founder-boundary"
-            aria-labelledby="judgement-title"
-          >
-            <div class="foundry-beat__copy">
-              <p class="foundry-beat__index">
-                <span>06</span>
-                <span>Human judgement</span>
-              </p>
-
-              <h2 id="judgement-title">
-                <span class="foundry-mask"><span data-mask-line>Everything delegated.</span></span>
-                <span class="foundry-mask foundry-mask--amber"><span data-mask-line>Except judgement.</span></span>
-              </h2>
-
-              <p class="foundry-beat__lede">
-                The founder chooses which outcomes matter, sets the boundaries
-                and remains accountable for irreversible decisions.
-              </p>
-
-              <a class="foundry-thesis-link foundry-thesis-link--final" href="./thesis/">
-                <span>Read the founding whitepaper</span>
-                <span aria-hidden="true">↗</span>
-              </a>
-            </div>
-          </section>
+            <div class="loopfig-foot mono"><span>Assisted</span><span>Automated</span><span class="on">Autonomous</span></div>
+          </figure>
         </div>
-
-        <a class="foundry-scroll-cue" href="#execution">
-          <span>Enter the continuum</span>
-          <span aria-hidden="true">↓</span>
-        </a>
       </div>
-    </div>
+    </section>
+
+    <!-- 02 · Execution -->
+    <section class="section border-top" id="execution" aria-labelledby="execution-title">
+      <div class="container">
+        <p class="eyebrow mono reveal"><span class="rule" aria-hidden="true"></span>02 · Execution</p>
+        <div class="stmt-grid">
+          <h2 id="execution-title" class="h-xl split">The cost of turning intention into output <em>is collapsing.</em></h2>
+          <div class="stmt-side">
+            <p class="lead reveal">AI already performs a meaningful share of work once supplied by people. Execution moves from assisted, to automated, to autonomous.</p>
+            <ul class="sq-list reveal" style="--d:120">
+              <li>As software becomes abundant, scarcity moves to attention, trust, distribution and ownership of feedback loops.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="modes">
+          <div class="mode reveal" style="--d:0;--fill:.33"><span class="mono">01 · Execution</span><h3>Assisted</h3><div class="bar"><i></i></div></div>
+          <div class="mode reveal" style="--d:140;--fill:.66"><span class="mono">02 · Execution</span><h3>Automated</h3><div class="bar"><i></i></div></div>
+          <div class="mode reveal" style="--d:280;--fill:1"><span class="mono">03 · Execution</span><h3>Autonomous</h3><div class="bar"><i></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · Verification -->
+    <section class="section band-ink grid-bg" id="verification" aria-labelledby="verification-title">
+      <div class="container">
+        <p class="eyebrow mono reveal"><span class="rule" aria-hidden="true"></span>03 · Verification</p>
+        <h2 id="verification-title" class="h-xl split">Execution creates output. <em>Verification turns it into value.</em></h2>
+        <ol class="loop" aria-label="The value creation loop">
+          <li style="--d:0"><span class="mono">01</span><strong>Intention</strong></li>
+          <li style="--d:150"><span class="mono">02</span><strong>Execution</strong></li>
+          <li style="--d:300"><span class="mono">03</span><strong>Validation</strong></li>
+          <li style="--d:450"><span class="mono">04</span><strong>Value</strong></li>
+        </ol>
+        <div class="stats">
+          <div class="stat reveal" style="--d:0"><div class="stat-n"><span data-count="4">4</span><span class="unit">steps</span></div><p>Intention, execution, validation, value.</p></div>
+          <div class="stat reveal" style="--d:120"><div class="stat-n"><span data-count="3">3</span><span class="unit">horizons</span></div><p>Company, contract research organization, then lab.</p></div>
+          <div class="stat reveal" style="--d:240"><div class="stat-n"><span data-count="1">1</span><span class="unit">founder</span></div><p>One accountable founder.</p></div>
+          <div class="stat reveal" style="--d:360"><div class="stat-n"><span data-count="0" data-from="3">0</span><span class="unit">standing</span></div><p>Zero standing employees is the direction.</p></div>
+        </div>
+        <p class="mono note reveal" style="margin-top:40px">Identify a valuable outcome. Close its execution-validation loop. Make verification cheap. Build distribution and feedback around it.</p>
+      </div>
+    </section>
+
+    <!-- 04 · Frontiers -->
+    <section class="section grid-bg" id="frontiers" aria-labelledby="frontiers-title">
+      <div class="container">
+        <p class="eyebrow mono reveal"><span class="rule" aria-hidden="true"></span>04 · Applications and research</p>
+        <h2 id="frontiers-title" class="h-xl split">Same loop. <em>Different cost of proof.</em></h2>
+        <div class="cards">
+          <article class="card reveal" style="--d:0">
+            <p class="mono"><span>Applications</span><span aria-hidden="true">A/01</span></p>
+            <h3>Software has been solved.</h3>
+            <div class="steps" aria-hidden="true"><span>Generate</span><span>Run</span><span>Test</span><span>Revise</span></div>
+            <p class="body">Generate. Run. Test. Revise. Cheap verification makes specialized software viable for smaller niches.</p>
+          </article>
+          <article class="card reveal" style="--d:140">
+            <p class="mono"><span>Research</span><span aria-hidden="true">R/02</span></p>
+            <h3>Verification is next.</h3>
+            <div class="steps" aria-hidden="true"><span>Cheaper</span><span>Faster</span><span>Autonomous</span></div>
+            <p class="body">Physical verification is slower and expensive. Make it cheaper, faster and increasingly autonomous.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · Scale -->
+    <section class="section border-top" id="scale" aria-labelledby="scale-title">
+      <div class="container">
+        <p class="eyebrow mono reveal"><span class="rule" aria-hidden="true"></span>05 · Company · CRO · Lab</p>
+        <div class="stmt-grid">
+          <h2 id="scale-title" class="h-xl split">Company. CRO. <em>Lab.</em></h2>
+          <p class="lead reveal">The Autonomous AI Company is my exploration function: company, contract research organization, then lab.</p>
+        </div>
+        <ol class="rows rows--compact" aria-label="The company, contract research organization and lab progression">
+          <li class="row reveal" style="--d:0"><span class="mono">01 · Now</span><h3>Zero-people company</h3><span class="arrow" aria-hidden="true">→</span></li>
+          <li class="row reveal" style="--d:120"><span class="mono">02 · Next</span><h3>Zero-people CRO</h3><span class="arrow" aria-hidden="true">→</span></li>
+          <li class="row reveal" style="--d:240"><span class="mono">03 · Frontier</span><h3>Zero-people lab</h3><span class="arrow" aria-hidden="true">→</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 06 · Judgement -->
+    <section class="section band-red judge" id="judgement" aria-labelledby="judgement-title">
+      <div class="judge-glow" aria-hidden="true"></div>
+      <div class="container">
+        <p class="eyebrow mono reveal"><span class="rule" aria-hidden="true"></span>06 · Human judgement</p>
+        <h2 id="judgement-title" class="h-xl split">Everything delegated. <em>Except judgement.</em></h2>
+        <p class="lead reveal">The founder chooses which outcomes matter, sets the boundaries and remains accountable for irreversible decisions.</p>
+        <div class="cta-row reveal" style="--d:150">
+          <a class="btn btn-white btn-lg magnetic" href="/thesis/">Read the founding whitepaper <span class="arr" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="foundry-footer">
-    <a class="foundry-lockup foundry-lockup--footer" href="#intention">
-      <img src="./logo-mark.svg" alt="">
-      <span>The Autonomous AI Company</span>
-    </a>
-    <p>Founder-led. Agent-operated. Accountable for outcomes.</p>
-    <p>© 2026 Dante Perea</p>
+  <footer class="footer">
+    <div class="container">
+      <p class="foot-tag reveal">Founder-led. Agent-operated. Accountable for outcomes.</p>
+      <div class="foot-cols">
+        <div>
+          <span class="mono">The company</span>
+          <a href="#intention">Zero standing employees</a>
+          <a href="#verification">The value creation loop</a>
+          <a href="#scale">Company · CRO · Lab</a>
+        </div>
+        <div>
+          <span class="mono">Whitepaper</span>
+          <a href="/thesis/">Read the founding whitepaper</a>
+          <a href="/thesis/#first-move">Which valuable loops can we close first?</a>
+          <a href="/thesis/#sources">Sources</a>
+        </div>
+        <div>
+          <span class="mono">Founder</span>
+          <a href="https://github.com/dante-perea" target="_blank" rel="noreferrer">Dante Perea · GitHub ↗</a>
+        </div>
+      </div>
+      <div class="wordmark" aria-hidden="true"><i class="sq"></i><span class="wm">autonomousai<b>.company</b></span></div>
+      <div class="foot-legal mono"><span>The Autonomous AI Company</span><span>© 2026 Dante Perea</span></div>
+    </div>
   </footer>
 </body>
 </html>

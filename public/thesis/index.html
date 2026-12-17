@@ -1,9 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0a0c12">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="color-scheme" content="light dark">
   <meta name="description" content="Dante Perea’s founding thesis on companies with zero standing employees, autonomous research organizations, and zero-people labs.">
   <link rel="canonical" href="https://autonomousai.company/thesis/">
   <meta property="og:type" content="article">
@@ -16,76 +17,54 @@
   <meta property="og:image:alt" content="The Autonomous AI Company founding thesis.">
   <meta name="twitter:card" content="summary_large_image">
   <title>The Autonomous AI Company | Founder Thesis</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;500;600&family=Saira:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css">
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Article",
-      "headline": "The Autonomous AI Company",
-      "alternativeHeadline": "A founding thesis on companies with zero standing employees",
-      "author": {
-        "@type": "Person",
-        "name": "Dante Perea",
-        "url": "https://github.com/dante-perea"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "The Autonomous AI Company",
-        "url": "https://autonomousai.company"
-      },
-      "mainEntityOfPage": "https://autonomousai.company/thesis/"
-    }
-  </script>
+  <link rel="icon" href="/logo-mark.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/GeistVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/GeistMonoVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try{if(localStorage.getItem('taic-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+  <link rel="stylesheet" href="/taic.css">
+  <script src="/site.js" type="module"></script>
 </head>
 <body class="whitepaper-page">
   <a class="skip-link" href="#whitepaper">Skip to the whitepaper</a>
-
-  <header class="site-header site-header--paper">
-    <a class="brand" href="../" aria-label="The Autonomous AI Company, home">
-      <img class="brand__mark" src="../logo-mark.svg" alt="">
-      <span class="brand__name">The Autonomous AI Company</span>
-    </a>
-
-    <nav class="site-nav" aria-label="Whitepaper navigation">
-      <a href="#applications">Applications</a>
-      <a href="#research">Research</a>
-      <a href="#company">The company</a>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="nav-cap nav-logo" href="/" aria-label="The Autonomous AI Company, home"><i class="sq" aria-hidden="true"></i><span><span class="long">The </span>Autonomous AI<span class="long"> Company</span></span></a>
+    <nav class="nav-cap nav-links" aria-label="Main">
+      <a class="nav-anchor" href="#applications">Applications</a>
+      <a class="nav-anchor" href="#research">Research</a>
+      <a class="nav-anchor" href="#company">The company</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm magnetic" href="/"><span class="nav-cta-long">Back to the company</span><span class="nav-cta-short">Back</span></a>
     </nav>
-
-    <a class="header-action" href="../">
-      <span class="header-action__long">Back to the company</span>
-      <span class="header-action__short">Back</span>
-    </a>
   </header>
 
-  <main class="paper-shell" id="whitepaper">
-    <aside class="paper-rail" aria-label="Whitepaper contents">
-      <p>Contents</p>
-      <ol>
-        <li><a href="#value">From work to value</a></li>
-        <li><a href="#assumptions">The thought experiment</a></li>
-        <li><a href="#applications">Applications</a></li>
-        <li><a href="#research">Research</a></li>
-        <li><a href="#company">The company</a></li>
-        <li><a href="#first-move">The first move</a></li>
-        <li><a href="#sources">Sources</a></li>
-      </ol>
-    </aside>
+  <main id="whitepaper">
+    <section class="paper-hero grid-bg" aria-labelledby="paper-title">
+      <div class="container">
+        <div class="meta mono"><span>Founder whitepaper · 2026</span><span class="meta-right">Applications · research · valuable loops</span></div>
+        <h1 id="paper-title" class="h-hero split">The Autonomous AI <em>Company</em></h1>
+        <p class="paper-sub reveal" style="--d:200">A founding thesis on companies with zero standing employees</p>
+        <div class="byline mono reveal" style="--d:300"><span>By Dante Perea</span><span>Applications · research · valuable loops</span></div>
+        <nav aria-label="Whitepaper contents">
+          <p class="eyebrow mono reveal" style="margin-top:clamp(48px,6vw,88px);margin-bottom:0"><span class="rule" aria-hidden="true"></span>Contents</p>
+          <ol class="rows toc">
+          <li class="row reveal" style="--d:0"><span class="mono">01</span><h3><a class="row-link" href="#value">From work to value</a></h3><span class="arrow" aria-hidden="true">↓</span></li>
+          <li class="row reveal" style="--d:60"><span class="mono">02</span><h3><a class="row-link" href="#assumptions">The thought experiment</a></h3><span class="arrow" aria-hidden="true">↓</span></li>
+          <li class="row reveal" style="--d:120"><span class="mono">03</span><h3><a class="row-link" href="#applications">Applications</a></h3><span class="arrow" aria-hidden="true">↓</span></li>
+          <li class="row reveal" style="--d:180"><span class="mono">04</span><h3><a class="row-link" href="#research">Research</a></h3><span class="arrow" aria-hidden="true">↓</span></li>
+          <li class="row reveal" style="--d:240"><span class="mono">05</span><h3><a class="row-link" href="#company">The company</a></h3><span class="arrow" aria-hidden="true">↓</span></li>
+          <li class="row reveal" style="--d:300"><span class="mono">06</span><h3><a class="row-link" href="#first-move">The first move</a></h3><span class="arrow" aria-hidden="true">↓</span></li>
+          <li class="row reveal" style="--d:360"><span class="mono">07</span><h3><a class="row-link" href="#sources">Sources</a></h3><span class="arrow" aria-hidden="true">↓</span></li>
+          </ol>
+        </nav>
+      </div>
+    </section>
 
-    <article class="whitepaper">
-      <header class="paper-title">
-        <p class="paper-type">Founder whitepaper · 2026</p>
-        <h1>The Autonomous AI Company</h1>
-        <p class="paper-subtitle">A founding thesis on companies with zero standing employees</p>
-        <div class="paper-byline">
-          <span>By Dante Perea</span>
-          <span>Applications · research · valuable loops</span>
-        </div>
-      </header>
-
+    <article class="paper">
+      <div class="container">
       <section id="value" aria-labelledby="value-title">
         <p class="paper-section-number">01</p>
         <h2 id="value-title">From work to value creation</h2>
@@ -208,7 +187,7 @@
       <section class="sources" id="sources" aria-labelledby="sources-title">
         <p class="paper-section-number">Notes</p>
         <h2 id="sources-title">Sources</h2>
-        <ol>
+        <ol class="sources-list">
           <li id="source-1"><a href="https://www.youtube.com/watch?v=Vv3CEAS_w34&t=2605s" target="_blank" rel="noreferrer">Sam Altman, Relentless podcast interview, July 2026, 43:25, YouTube.</a></li>
           <li id="source-2"><a href="https://blog.samaltman.com/the-gentle-singularity" target="_blank" rel="noreferrer">Sam Altman, “The Gentle Singularity,” June 10, 2025.</a></li>
           <li id="source-3"><a href="https://x.com/elonmusk/status/1893810875875889507" target="_blank" rel="noreferrer">Elon Musk, X post, February 23, 2025.</a></li>
@@ -217,21 +196,38 @@
           <li id="source-6"><a href="https://periodic.com/" target="_blank" rel="noreferrer">Periodic Labs, company overview, accessed July 28, 2026.</a></li>
         </ol>
       </section>
-
-      <footer class="paper-end">
-        <p>The Autonomous AI Company</p>
-        <a class="button button--dark" href="../">Back to the company</a>
-      </footer>
+        <footer class="paper-end">
+          <p>The Autonomous AI Company</p>
+          <a class="btn btn-primary btn-lg magnetic glow" href="/">Back to the company <span class="arr" aria-hidden="true">→</span></a>
+        </footer>
+      </div>
     </article>
   </main>
 
-  <footer class="site-footer site-footer--paper">
-    <div class="site-footer__brand">
-      <img src="../logo-mark.svg" alt="">
-      <span>The Autonomous AI Company</span>
+  <footer class="footer">
+    <div class="container">
+      <p class="foot-tag reveal">Founder-led. Agent-operated. Accountable for outcomes.</p>
+      <div class="foot-cols">
+        <div>
+          <span class="mono">The company</span>
+          <a href="/#intention">Zero standing employees</a>
+          <a href="/#verification">The value creation loop</a>
+          <a href="/#scale">Company · CRO · Lab</a>
+        </div>
+        <div>
+          <span class="mono">Whitepaper</span>
+          <a href="/thesis/">Read the founding whitepaper</a>
+          <a href="/thesis/#first-move">Which valuable loops can we close first?</a>
+          <a href="/thesis/#sources">Sources</a>
+        </div>
+        <div>
+          <span class="mono">Founder</span>
+          <a href="https://github.com/dante-perea" target="_blank" rel="noreferrer">Dante Perea · GitHub ↗</a>
+        </div>
+      </div>
+      <div class="wordmark" aria-hidden="true"><i class="sq"></i><span class="wm">autonomousai<b>.company</b></span></div>
+      <div class="foot-legal mono"><span>The Autonomous AI Company</span><span>© 2026 Dante Perea</span></div>
     </div>
-    <p>Founder-led. Agent-operated. Accountable for outcomes.</p>
-    <p>© 2026 Dante Perea</p>
   </footer>
 </body>
 </html>
